@@ -43,7 +43,7 @@
       "Hugo van Kemenade",
       "Clemens Weiß",
       "Anthony Wilder Wohns",
-      "Brian C. Zhang",
+      "Shing H. Zhan",
       "Brian C. Zhang",
       "Marianne Aspbury",
       "Nikolas A. Baya",
@@ -93,7 +93,7 @@
       "Peter D. Fields",
       "Benjamin C. Haller",
       "Xin Huang",
-      "Ben Jeffery",
+      "Benjamin Jeffrey",
       "Kevin Korfmann",
       "Christopher C. Kyriazis",
       "Jiseon Min",
@@ -151,12 +151,13 @@
     "type": "article",
     "doi": "https://doi.org/10.1038/s41586-023-06831-w",
     "url": "https://doi.org/10.1038/s41586-023-06831-w",
-    "cited_by_count": 77,
+    "cited_by_count": 86,
     "counts_by_year": {
-      "2026": 8,
-      "2025": 55,
-      "2024": 12,
-      "2023": 2
+      "2026": 14,
+      "2025": 56,
+      "2024": 13,
+      "2023": 2,
+      "2019": 1
     },
     "authors": [
       "Matthew Silcocks",
@@ -185,16 +186,16 @@
     "id": "https://openalex.org/W4323047994",
     "title": "Expanding the stdpopsim species catalog, and lessons learned for realistic genome simulations",
     "year": 2023,
-    "date": "2023-03-03",
+    "date": "2023-06-21",
     "venue": "eLife",
     "type": "article",
     "doi": "https://doi.org/10.7554/elife.84874.3",
     "url": "https://doi.org/10.7554/elife.84874.3",
-    "cited_by_count": 70,
+    "cited_by_count": 72,
     "counts_by_year": {
-      "2026": 33,
+      "2026": 34,
       "2025": 15,
-      "2024": 13,
+      "2024": 14,
       "2023": 9
     },
     "authors": [
@@ -252,13 +253,13 @@
     "type": "article",
     "doi": "https://doi.org/10.1093/genetics/iyab229",
     "url": "https://doi.org/10.1093/genetics/iyab229",
-    "cited_by_count": 493,
+    "cited_by_count": 542,
     "counts_by_year": {
-      "2026": 180,
-      "2025": 132,
-      "2024": 100,
-      "2023": 63,
-      "2022": 18
+      "2026": 206,
+      "2025": 140,
+      "2024": 107,
+      "2023": 69,
+      "2022": 20
     },
     "authors": [
       "Franz Baumdicker",
@@ -301,7 +302,7 @@
     "title": "Efficient ancestry and mutation simulation with msprime 1.0",
     "year": 2021,
     "date": "2021-01-01",
-    "venue": "UNC Libraries",
+    "venue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
     "type": "article",
     "doi": "https://doi.org/10.17615/wh2m-xz62",
     "url": "https://doi.org/10.17615/wh2m-xz62",
@@ -352,15 +353,15 @@
     "type": "article",
     "doi": "https://doi.org/10.7554/elife.54967",
     "url": "https://doi.org/10.7554/elife.54967",
-    "cited_by_count": 221,
+    "cited_by_count": 230,
     "counts_by_year": {
-      "2026": 52,
-      "2025": 40,
-      "2024": 34,
-      "2023": 32,
-      "2022": 29,
-      "2021": 21,
-      "2020": 13
+      "2026": 56,
+      "2025": 42,
+      "2024": 36,
+      "2023": 30,
+      "2022": 30,
+      "2021": 24,
+      "2020": 12
     },
     "authors": [
       "Jeffrey R. Adrion",
