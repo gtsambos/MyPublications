@@ -8,9 +8,9 @@
     "type": "article",
     "doi": "https://doi.org/10.1038/s41592-026-03325-1",
     "url": "https://doi.org/10.1038/s41592-026-03325-1",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "counts_by_year": {
-      "2026": 6
+      "2026": 7
     },
     "authors": [
       "Ben Jeffery",
@@ -26,7 +26,7 @@
       "Gregor Gorjanc",
       "Graham Gower",
       "Simon Gravel",
-      "Jeremy Guez",
+      "Jérémy Guez",
       "Benjamin C. Haller",
       "Andrew D. Kern",
       "Lloyd Kirk",
@@ -41,7 +41,7 @@
       "Duncan Mbuli-Robertson",
       "Murillo F. Rodrigues",
       "Hugo van Kemenade",
-      "Clemens Weiß",
+      "Clemens L. Weiß",
       "Anthony Wilder Wohns",
       "Shing H. Zhan",
       "Brian C. Zhang",
@@ -87,7 +87,7 @@
       "Nathaniel S. Pope",
       "Murillo F. Rodrigues",
       "Silas B. Tittes",
-      "Linh N Tran",
+      "Linh N. Tran",
       "Ornob Alam",
       "Maria Izabel A. Cavassim",
       "Peter D. Fields",
@@ -151,11 +151,11 @@
     "type": "article",
     "doi": "https://doi.org/10.1038/s41586-023-06831-w",
     "url": "https://doi.org/10.1038/s41586-023-06831-w",
-    "cited_by_count": 86,
+    "cited_by_count": 85,
     "counts_by_year": {
       "2026": 14,
       "2025": 56,
-      "2024": 13,
+      "2024": 12,
       "2023": 2,
       "2019": 1
     },
@@ -191,10 +191,10 @@
     "type": "article",
     "doi": "https://doi.org/10.7554/elife.84874.3",
     "url": "https://doi.org/10.7554/elife.84874.3",
-    "cited_by_count": 72,
+    "cited_by_count": 71,
     "counts_by_year": {
       "2026": 34,
-      "2025": 15,
+      "2025": 14,
       "2024": 14,
       "2023": 9
     },
@@ -253,13 +253,13 @@
     "type": "article",
     "doi": "https://doi.org/10.1093/genetics/iyab229",
     "url": "https://doi.org/10.1093/genetics/iyab229",
-    "cited_by_count": 542,
+    "cited_by_count": 540,
     "counts_by_year": {
       "2026": 206,
-      "2025": 140,
-      "2024": 107,
-      "2023": 69,
-      "2022": 20
+      "2025": 138,
+      "2024": 105,
+      "2023": 70,
+      "2022": 21
     },
     "authors": [
       "Franz Baumdicker",
@@ -353,14 +353,14 @@
     "type": "article",
     "doi": "https://doi.org/10.7554/elife.54967",
     "url": "https://doi.org/10.7554/elife.54967",
-    "cited_by_count": 230,
+    "cited_by_count": 227,
     "counts_by_year": {
-      "2026": 56,
+      "2026": 55,
       "2025": 42,
-      "2024": 36,
+      "2024": 35,
       "2023": 30,
-      "2022": 30,
-      "2021": 24,
+      "2022": 31,
+      "2021": 22,
       "2020": 12
     },
     "authors": [
